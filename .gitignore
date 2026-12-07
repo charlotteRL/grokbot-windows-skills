@@ -1,0 +1,19 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+.idea/
+
+# Logs and scan output (may contain personal paths)
+*.log
+*.csv
+cleanup-log-*
+health-*.md
+pc-survey/
+
+# Secrets
+.env
+*.key
+*.pem
